@@ -8,9 +8,9 @@
     let overlay = null;
     const TRANSITION_PAGES = new Set([
         "index.html",
-        "profissional.html",
-        "independente.html",
-        "formacao.html",
+        "services.html",
+        "games.html",
+        "assets.html",
         "vrchat.html",
         "privacy-security-principles.html",
         "termos-de-uso.html",
@@ -19,9 +19,9 @@
     ]);
     const PAGE_SUBTITLE = {
         "index.html": "Home",
-        "profissional.html": "Services",
-        "independente.html": "Games",
-        "formacao.html": "Assets",
+        "services.html": "Services",
+        "games.html": "Games",
+        "assets.html": "Assets",
         "vrchat.html": "VRChat",
         "privacy-security-principles.html": "Privacy & Security",
         "termos-de-uso.html": "Terms of Use",
