@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            const doc = document.documentElement;
+            doc.classList.add("page-transition-preload");
+            const map = {
+                "index.html": "Home",
+                "profissional.html": "Services",
+                "independente.html": "Games",
+                "formacao.html": "Assets",
+                "vrchat.html": "VRChat",
+                "privacy-security-principles.html": "Privacy & Security",
+                "termos-de-uso.html": "Terms of Use",
+                "politica-de-privacidade.html": "Privacy Policy",
+                "politica-de-cookies.html": "Cookie Policy"
+            };
+            const pending = sessionStorage.getItem("transitionNextPageSubtitle");
+            const current = (location.pathname.split("/").pop() || "index.html");
+            const subtitle = pending || map[current] || "";
+            doc.style.setProperty("--page-transition-subtitle", JSON.stringify(subtitle));
+        })();
+    </script>
+    <meta name="description" content="Princípios de privacidade e segurança da Ultra Knight Climax — jogos digitais, assets e conteúdo VRChat.">
+    <meta property="og:title" content="Ultra Knight Climax — Privacidade & Segurança">
+    <meta property="og:description" content="Privacidade e segurança no site, jogos autorais, assets e projetos VRChat da Ultra Knight Climax.">
+    <meta property="og:image" content="img/minha-foto.png">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ultra Knight Climax — Privacidade & Segurança">
+    <meta name="twitter:description" content="Privacidade e segurança no site, jogos autorais, assets e projetos VRChat da Ultra Knight Climax.">
+    <meta name="twitter:image" content="img/minha-foto.png">
+    <title>Ultra Knight Climax — Privacidade & Segurança</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script src="animations.js" defer></script>
+</head>
+
+<button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+    <span class="material-symbols-outlined">arrow_upward</span>
+</button>
+
+<body>
+    <div id="particles-bg"></div>
+    <main class="main-content">
+        <header class="navbar-custom">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg px-0">
+                    <a class="navbar-brand logo card-hover-2 m-0 px-2" href="index.html">Ultra Knight Climax</a>
+
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir navegação">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+                        <div class="navbar-nav nav-links-wrapper mx-auto">
+                            <a href="profissional.html" class="nav-link card-hover-2" data-i18n="home.nav.services">Serviços</a>
+                            <a href="independente.html" class="nav-link card-hover-2" data-i18n="home.nav.games">Jogos</a>
+                            <a href="formacao.html" class="nav-link card-hover-2" data-i18n="home.nav.assets">Assets</a>
+                            <a href="vrchat.html" class="nav-link card-hover-2" data-i18n="home.nav.vrchat">VRChat</a>
+                            <a href="privacy-security-principles.html" class="nav-link card-hover-2 text-decoration-underline" data-i18n="home.nav.security">Privacidade & Segurança</a>
+                        </div>
+
+                        <div class="language-wrapper navbar-controls">
+                            <label class="mouse-effects-toggle" for="mouseEffectsSwitcher" title="Efeitos do mouse">
+                                <span class="material-symbols-outlined mouse-effects-icon" aria-hidden="true">near_me</span>
+                                <input type="checkbox" id="mouseEffectsSwitcher" class="mouse-effects-switch" aria-label="Efeitos do mouse">
+                                <span class="mouse-effects-slider"></span>
+                            </label>
+                            <select id="languageSwitcher" class="form-select form-select-sm">
+                                <option value="en">EN</option>
+                                <option value="pt">PT</option>
+                            </select>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <canvas id="heroMeshCanvas" class="hero-mesh-canvas"></canvas>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+                        <div class="hero-card card-hover">
+                            <div class="row align-items-center">
+                                <div class="col-lg-1 text-center">
+                                    <span class="material-symbols-outlined p-3 tag shake" style="font-size: 55px;">verified_user</span>
+                                </div>
+                                <div class="col-lg-11">
+                                    <p class="professional-description mb-0 mx-3" data-i18n="securityPage.heroDescription">
+                                        Esta página reúne princípios de privacidade, segurança, governança e arquitetura segura aplicados à engenharia de software, com foco em responsabilidade técnica, compliance e resiliência operacional.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main class="pt-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+                        <section class="experience-section py-5">
+                            <div class="experience-wrapper">
+                                <h2 class="section-title card-hover-3 mb-4 p-2" data-i18n="securityPage.title">Privacidade & Segurança</h2>
+                                <div class="experience-card card-hover">
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.positioningTitle">1. Princípios Profissionais</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.positioningText">Entendo privacidade e segurança como pilares centrais de qualquer produto digital. Minha atuação prioriza proteção de dados, rastreabilidade de decisões técnicas e conformidade com normas como LGPD.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.privacyByDesignTitle">2. Privacy by Design</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.privacyByDesignText_1">A privacidade é considerada desde as etapas iniciais de arquitetura e desenvolvimento de software, buscando minimizar coleta excessiva de dados, reduzir riscos e fortalecer transparência no tratamento de informações.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.privacyByDesignText_2">Sempre que possível, soluções são planejadas considerando princípios de minimização de dados, segregação de acesso e proteção das informações tratadas.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.informationSecurityTitle">3. Segurança da Informação</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityText_1">São adotadas práticas voltadas à segurança de aplicações, proteção de informações e fortalecimento da integridade dos sistemas.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.informationSecurityText_2">Entre os princípios considerados estão:</p>
+                                        <ul>
+                                            <li><p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityItem1">controle de acesso e permissões</p></li>
+                                            <li><p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityItem2">segregação de funcionalidades</p></li>
+                                            <li><p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityItem3">validação de entradas e tratamento de dados</p></li>
+                                            <li><p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityItem4">proteção contra alterações indevidas</p></li>
+                                            <li><p class="professional-description-2 mb-1" data-i18n="securityPage.informationSecurityItem5">preocupação com rastreabilidade e auditoria</p></li>
+                                            <li><p class="professional-description-2 mb-0" data-i18n="securityPage.informationSecurityItem6">redução de exposição desnecessária de informações</p></li>
+                                        </ul>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.governanceAndComplianceTitle">4. Governança e Conformidade</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.governanceAndComplianceText_1">Os princípios relacionados à LGPD influenciam diretamente decisões técnicas, arquitetura de sistemas e organização das informações.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.governanceAndComplianceText_2">O objetivo é incentivar soluções mais transparentes, seguras e alinhadas às boas práticas de governança de dados.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.transparencyAndResponsibilityTitle">5. Transparência e Responsabilidade</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.transparencyAndResponsibilityText_1">A transparência no tratamento de informações, clareza de comunicação e responsabilidade sobre dados tratados são considerados elementos essenciais para construção de aplicações confiáveis.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.transparencyAndResponsibilityText_2">As políticas disponibilizadas neste site buscam refletir esse compromisso de maneira acessível e objetiva.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.maturityTitle">6. Demonstração de maturidade</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.maturityText">Adoto práticas de versionamento disciplinado, revisão de código, controle de acesso por menor privilégio, gestão de dependências e documentação técnica orientada a risco.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.complianceTitle">7. Prova prática de pensamento em compliance</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.complianceText">Estruturo soluções com preocupação real em base legal de tratamento, minimização de dados, trilhas de auditoria e governança de incidentes. Compliance é refletido diretamente em decisões arquiteturais e técnicas objetivas.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.architectureTitle">8. Princípios arquiteturais</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.architectureText">Priorizo modularidade, baixo acoplamento, defesa em profundidade, separação entre dados sensíveis e componentes públicos, além de monitoramento para detecção precoce de falhas e anomalias.</p>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.engineeringText">Construo sistemas sustentáveis, legíveis e escaláveis, equilibrando velocidade de entrega com resiliência operacional. Qualidade e segurança caminham junto à produtividade.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.manifestoText">Código limpo, observabilidade, segregação de responsabilidades e validação contínua são fundamentos para reduzir riscos. Segurança não é etapa final: é requisito desde a modelagem até o deploy.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.cultureTitle">9. Cultura de segurança</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.cultureText">Promovo cultura de segurança por meio de padrões, aprendizado contínuo, comunicação clara e responsabilidade compartilhada entre produto, engenharia e operação.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.continuousCommitmentTitle">10. Compromisso contínuo</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="securityPage.continuousCommitmentText">Privacidade e segurança evoluem junto com jogos, redes sociais e o ecossistema VRChat. Esta página e nossas políticas serão revisadas periodicamente para refletir novas práticas, tecnologias e necessidades da comunidade.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="securityPage.continuousCommitmentText_2">Segurança e respeito ao usuário não são extras — são parte essencial de cada jogo, asset e experiência que criamos.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="securityPage.contactTitle">Contato</h3>
+                                        <p class="professional-description-2 mb-0">
+                                            <span data-i18n="securityPage.contactPrefix">Para dúvidas sobre privacidade, segurança ou nosso conteúdo, entre em contato pelo e-mail: </span><a class="link-contact" href="mailto:ultraclimax200@gmail.com">ultraclimax200@gmail.com</a>
+                                        </p>
+                                    </div>
+                                    <div class="project-block mb-0">
+                                        <p class="professional-period mb-0">
+                                            <span data-i18n="securityPage.updateTitle">Última atualização</span>:
+                                            <span data-i18n="securityPage.updateDate">10 de Junho de 2026</span>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-contact">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span class="material-symbols-outlined footer-icon">mail</span>
+                            <span data-i18n="footer.contact">Contato:</span>
+                            <a href="mailto:ultraclimax200@gmail.com">ultraclimax200@gmail.com</a>
+                        </span>
+                    </p>
+                    <p class="footer-contact">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span class="material-symbols-outlined footer-icon">smart_display</span>
+                            <span>YouTube:</span>
+                            <a href="https://www.youtube.com/@Ultra_Climax" target="_blank">@Ultra_Climax</a>
+                        </span>
+                    </p>
+                </div>
+
+                <div class="footer-right">
+                    <p class="footer-copy">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span data-i18n="home.footer.copy">© </span>
+                            <a href="index.html">Ultra Knight Climax</a>
+                        </span>
+                    </p>
+                    <div class="footer-policy-links">
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a href="termos-de-uso.html" data-i18n="footer.terms">Termos de Uso</a>
+                            </span>
+                        </p>
+                        <div class="vr"></div>
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a href="politica-de-privacidade.html" data-i18n="footer.privacy">Política de Privacidade</a>
+                            </span>
+                        </p>
+                        <div class="vr"></div>
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a href="politica-de-cookies.html" data-i18n="footer.cookies">Política de Cookies</a>
+                            </span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="particles.js"></script>
+    <script src="malha.js"></script>
+    <script src="translations.js"></script>
+    <script src="mouse.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

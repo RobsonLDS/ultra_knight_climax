@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            const doc = document.documentElement;
+            doc.classList.add("page-transition-preload");
+            const map = {
+                "index.html": "Home",
+                "profissional.html": "Services",
+                "independente.html": "Games",
+                "formacao.html": "Assets",
+                "vrchat.html": "VRChat",
+                "privacy-security-principles.html": "Privacy & Security",
+                "termos-de-uso.html": "Terms of Use",
+                "politica-de-privacidade.html": "Privacy Policy",
+                "politica-de-cookies.html": "Cookie Policy"
+            };
+            const pending = sessionStorage.getItem("transitionNextPageSubtitle");
+            const current = (location.pathname.split("/").pop() || "index.html");
+            const subtitle = pending || map[current] || "";
+            doc.style.setProperty("--page-transition-subtitle", JSON.stringify(subtitle));
+        })();
+    </script>
+    <meta name="description" content="Política de Cookies do site Ultra Knight Climax.">
+    <meta property="og:title" content="Política de Cookies | Ultra Knight Climax">
+    <meta property="og:description" content="Saiba como os cookies são utilizados no site Ultra Knight Climax.">
+    <meta property="og:image" content="img/minha-foto.png">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Política de Cookies | Ultra Knight Climax">
+    <meta name="twitter:description" content="Saiba como os cookies são utilizados no site Ultra Knight Climax.">
+    <meta name="twitter:image" content="img/minha-foto.png">
+    <title>Política de Cookies | Ultra Knight Climax</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script src="animations.js" defer></script>
+</head>
+
+<button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+    <span class="material-symbols-outlined">arrow_upward</span>
+</button>
+
+<body>
+    <div id="particles-bg"></div>
+    <main class="main-content">
+        <header class="navbar-custom">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg px-0">
+                    <a class="navbar-brand logo card-hover-2 m-0 px-2" href="index.html">Ultra Knight Climax</a>
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir navegação">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+                        <div class="navbar-nav nav-links-wrapper mx-auto">
+                            <a href="profissional.html" class="nav-link card-hover-2" data-i18n="home.nav.services">Serviços</a>
+                            <a href="independente.html" class="nav-link card-hover-2" data-i18n="home.nav.games">Jogos</a>
+                            <a href="formacao.html" class="nav-link card-hover-2" data-i18n="home.nav.assets">Assets</a>
+                            <a href="vrchat.html" class="nav-link card-hover-2" data-i18n="home.nav.vrchat">VRChat</a>
+                            <a href="privacy-security-principles.html" class="nav-link card-hover-2" data-i18n="home.nav.security">Privacidade & Segurança</a>
+                        </div>
+                        <div class="language-wrapper navbar-controls">
+                            <label class="mouse-effects-toggle" for="mouseEffectsSwitcher" title="Efeitos do mouse">
+                                <span class="material-symbols-outlined mouse-effects-icon" aria-hidden="true">near_me</span>
+                                <input type="checkbox" id="mouseEffectsSwitcher" class="mouse-effects-switch" aria-label="Efeitos do mouse">
+                                <span class="mouse-effects-slider"></span>
+                            </label>
+                            <select id="languageSwitcher" class="form-select form-select-sm">
+                                <option value="en">EN</option>
+                                <option value="pt">PT</option>
+                            </select>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <canvas id="heroMeshCanvas" class="hero-mesh-canvas"></canvas>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+                        <div class="hero-card card-hover">
+                            <div class="row align-items-center">
+                                <div class="col-lg-1 text-center">
+                                    <span class="material-symbols-outlined p-3 tag shake" style="font-size: 55px;">cookie</span>
+                                </div>
+                                <div class="col-lg-11">
+                                    <p class="professional-description mb-0 mx-3" data-i18n="cookiesPage.heroDescription">
+                                        Esta Política de Cookies explica como cookies e tecnologias semelhantes podem ser utilizados para melhorar o funcionamento e a análise do site.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <main class="pt-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+                        <section class="experience-section py-5">
+                            <div class="experience-wrapper">
+                                <h2 class="section-title card-hover-3 mb-4 p-2" data-i18n="cookiesPage.title">Política de Cookies</h2>
+                                <div class="experience-card card-hover">
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec1Title">1. O que são cookies</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="cookiesPage.sec1P1">Cookies são pequenos arquivos armazenados no dispositivo do usuário para lembrar preferências e melhorar a experiência de navegação.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.sec1P2">Os cookies podem ser utilizados para manter preferências de interface, melhorar desempenho, garantir funcionalidades essenciais e auxiliar na análise de navegação do site.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec2Title">2. Como usamos cookies</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.sec2P1">Podemos utilizar cookies para funcionalidades essenciais do site, análise de uso e aprimoramento de desempenho.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec3Title">3. Gerenciamento de cookies</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.sec3P1">Você pode configurar seu navegador para bloquear ou remover cookies, ciente de que alguns recursos podem ser afetados.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec4Title">4. Atualizações desta política</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.sec4P1">Esta política pode ser revisada periodicamente para refletir alterações legais ou técnicas no site.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec5Title">5. Cookies e serviços de terceiros</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="cookiesPage.sec5P1">O site pode utilizar serviços e recursos de terceiros que empregam cookies ou tecnologias semelhantes para fins de desempenho, carregamento de conteúdo, segurança e funcionamento da plataforma.</p>
+                                        <p class="professional-description-2 mb-1" data-i18n="cookiesPage.sec5P2">O site pode carregar recursos externos, como bibliotecas, fontes e componentes hospedados por provedores terceirizados.</p>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.sec5P3">Esses serviços podem coletar informações técnicas limitadas, como endereço IP, tipo de navegador e dados de navegação.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec6Title">6. Consentimento</h3>
+                                        <p class="professional-description-2 mb-1" data-i18n="cookiesPage.sec6P1">Ao continuar navegando neste site, você concorda com o uso de cookies conforme descrito nesta Política de Cookies.</p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.sec7Title">7. Tipos de cookies utilizados</h3>
+                                        <ul>
+                                            <li><p class="professional-description-2 mb-1"><strong data-i18n="cookiesPage.sec7Item1Strong">Cookies essenciais:</strong><span data-i18n="cookiesPage.sec7Item1Text"> Necessários para funcionalidades básicas e estabilidade do site</span></p></li>
+                                            <li><p class="professional-description-2 mb-1"><strong data-i18n="cookiesPage.sec7Item2Strong">Cookies de desempenho:</strong><span data-i18n="cookiesPage.sec7Item2Text"> Coletam dados sobre como os usuários interagem com o site, como páginas visitadas e tempo de permanência.</span></p></li>
+                                            <li><p class="professional-description-2 mb-0"><strong data-i18n="cookiesPage.sec7Item3Strong">Cookies de preferências:</strong><span data-i18n="cookiesPage.sec7Item3Text"> Fornecem funcionalidades adicionais, como lembrar preferências de usuário.</span></p></li>
+                                        </ul>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.contactTitle">Contato</h3>
+                                        <p class="professional-description-2 mb-0"><span data-i18n="cookiesPage.contactPrefix">Em caso de dúvidas relacionadas a esta Política de Cookies, entre em contato através do e-mail: </span><a class="link-contact" href="mailto:ultraclimax200@gmail.com">ultraclimax200@gmail.com</a></p>
+                                    </div>
+                                    <div class="project-block">
+                                        <h3 class="professional-subtitle mb-3" data-i18n="cookiesPage.updateTitle">Última atualização</h3>
+                                        <p class="professional-description-2 mb-0" data-i18n="cookiesPage.updateDate">06 de Maio de 2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-contact">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span class="material-symbols-outlined footer-icon">mail</span>
+                            <span data-i18n="footer.contact">Contato:</span>
+                            <a href="mailto:ultraclimax200@gmail.com">ultraclimax200@gmail.com</a>
+                        </span>
+                    </p>
+                    <p class="footer-contact">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span class="material-symbols-outlined footer-icon">smart_display</span>
+                            <span>YouTube:</span>
+                            <a href="https://www.youtube.com/@Ultra_Climax" target="_blank">@Ultra_Climax</a>
+                        </span>
+                    </p>
+                </div>
+                <!-- COLUNA DIREITA -->
+                <div class="footer-right">
+                    <p class="footer-copy">
+                        <span class="card-hover-4 p-1 px-2">
+                            <span data-i18n="home.footer.copy">© </span> 
+                            <a href="index.html">Ultra Knight Climax</a>
+                        </span>
+                    </p>
+                    <div class="footer-policy-links">
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a href="termos-de-uso.html" data-i18n="footer.terms">Termos de Uso</a>
+                            </span>
+                        </p>
+                        <div class="vr"></div>
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a href="politica-de-privacidade.html" data-i18n="footer.privacy">Política de Privacidade</a>
+                            </span>
+                        </p>
+                        <div class="vr"></div>
+                        <p class="footer-copy">
+                            <span class="card-hover-4 p-1 px-2">
+                                <a class="text-decoration-underline" href="politica-de-cookies.html" data-i18n="footer.cookies">Política de Cookies</a>
+                            </span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="particles.js"></script>
+    <script src="malha.js"></script>
+    <script src="translations.js"></script>
+    <script src="mouse.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

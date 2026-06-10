@@ -1,0 +1,562 @@
+[
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Apache Airflow: orquestrando seu primeiro pipeline de dados",
+    "titulo_certificado_en": "Apache Airflow: Orchestrating Your First Data Pipeline",
+    "data_certificado": "27-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/apache-airflow-primeiro-pipeline-dados?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/apache-airflow-primeiro-pipeline-dados?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"Banco de Dados\" AWS",
+    "titulo_certificado_en": "Immersion Day \"Database\" AWS",
+    "data_certificado": "05-07-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-banco-de-dados.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-banco-de-dados.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"Containers\" AWS",
+    "titulo_certificado_en": "Immersion Day \"Containers\" AWS",
+    "data_certificado": "21-06-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-containers.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-containers.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"DevOps\" AWS",
+    "titulo_certificado_en": "Immersion Day \"DevOps\" AWS",
+    "data_certificado": "21-06-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-devops.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-devops.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"EKS\" AWS",
+    "titulo_certificado_en": "Immersion Day \"EKS\" AWS",
+    "data_certificado": "24-06-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-eks.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-eks.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"General\" AWS",
+    "titulo_certificado_en": "Immersion Day \"General\" AWS",
+    "data_certificado": "19-06-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-general.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-general.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"Migration\" AWS",
+    "titulo_certificado_en": "Immersion Day \"Migration\" AWS",
+    "data_certificado": "02-07-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-migration.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-migration.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "AWS",
+    "escola_imagem": "img/aws.png",
+    "titulo_certificado_pt_br": "Immersion Day \"Security\" AWS",
+    "titulo_certificado_en": "Immersion Day \"Security\" AWS",
+    "data_certificado": "25-06-2024",
+    "link_certificado_pt_br": "img/certifiers/immersion-day-aws-security.pdf",
+    "link_certificado_en": "img/certifiers/immersion-day-aws-security.pdf",
+    "imagem_certificado": "img/aws.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Blender: abertura de UV",
+    "titulo_certificado_en": "Blender: UV Opening",
+    "data_certificado": "12-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/blender-abertura-uv?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/blender-abertura-uv?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Blender: criando um modelo 3D",
+    "titulo_certificado_en": "Blender: Creating a 3D model",
+    "data_certificado": "24-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/blender-criando-primeiro-modelo-3d?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/blender-criando-primeiro-modelo-3d?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Blender: entendendo o Box Modeling",
+    "titulo_certificado_en": "Blender: Understanding the Box Modeling",
+    "data_certificado": "27-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/blender-entendendo-box-modeling?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/blender-entendendo-box-modeling?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Bootstrap 5: novos recursos e práticas recomendadas de HTML, CSS e JavaScript",
+    "titulo_certificado_en": "Bootstrap 5: New Features and HTML, CSS, and JavaScript Best Practices",
+    "data_certificado": "07-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/bootstrap-5-novos-recursos-praticas-html-css-javascript?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/bootstrap-5-novos-recursos-praticas-html-css-javascript?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Bootstrap5: crie uma landing page responsiva",
+    "titulo_certificado_en": "Bootstrap5: create a responsive landing page",
+    "data_certificado": "04-12-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/bootstrap5-landing-page-responsiva?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/bootstrap5-landing-page-responsiva?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "ChatGPT e programação: aumente sua produtividade",
+    "titulo_certificado_en": "ChatGPT and scheduling: increase your productivity",
+    "data_certificado": "28-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/chatgpt-programacao-aumente-produtividade?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/chatgpt-programacao-aumente-produtividade?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Comunicação: como se expressar bem e ser compreendido",
+    "titulo_certificado_en": "Communication: how to express yourself well and be understood",
+    "data_certificado": "27-09-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/comunicacao-se-expressar-bem-ser-compreendido?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/comunicacao-se-expressar-bem-ser-compreendido?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Udemy",
+    "escola_imagem": "img/udemy.png",
+    "titulo_certificado_pt_br": "Desenvolvimento Web Completo 2023 - 20 cursos + 20 projetos",
+    "titulo_certificado_en": "Complete Web Development 2023 – 20 Courses + 20 Projects",
+    "data_certificado": "12-06-2023",
+    "link_certificado_pt_br": "https://www.udemy.com/certificate/UC-3008b330-cd9c-4faa-b7ab-65ee9ca6113e/",
+    "link_certificado_en": "https://www.udemy.com/certificate/UC-3008b330-cd9c-4faa-b7ab-65ee9ca6113e/",
+    "imagem_certificado": "img/udemy-nome.png"
+  },
+  {
+    "escola_titulo": "Udemy",
+    "escola_imagem": "img/udemy.png",
+    "titulo_certificado_pt_br": "Formação Cientista de Dados: O Curso Completo [2023]",
+    "titulo_certificado_en": "Data Scientist Training: The Complete Course [2023]",
+    "data_certificado": "15-06-2023",
+    "link_certificado_pt_br": "https://www.udemy.com/certificate/UC-1f1a9a97-83cd-4d44-b61a-1b6ccf00b88b/",
+    "link_certificado_en": "https://www.udemy.com/certificate/UC-1f1a9a97-83cd-4d44-b61a-1b6ccf00b88b/",
+    "imagem_certificado": "img/udemy-nome.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django: autenticação com OAuth2.0",
+    "titulo_certificado_en": "Django: authentication with OAuth2.0",
+    "data_certificado": "25-10-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-autenticacao-oauth2-0?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-autenticacao-oauth2-0?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django: autenticação de formulários e alerta",
+    "titulo_certificado_en": "Django: forms authentication and alerts",
+    "data_certificado": "26-06-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-autenticacao-formularios-alerta?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-autenticacao-formularios-alerta?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django: CRUD e persistência no S3",
+    "titulo_certificado_en": "Django: CRUD and persistence on S3",
+    "data_certificado": "26-06-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-crud-persistencia-s3?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-crud-persistencia-s3?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django: persistência de dados e Admin",
+    "titulo_certificado_en": "Django: data persistence and Admin",
+    "data_certificado": "24-06-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-persistencia-dados-admin?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-persistencia-dados-admin?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django: templates e boas práticas",
+    "titulo_certificado_en": "Django: templates and best practices",
+    "data_certificado": "15-05-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-templates-boas-praticas?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-templates-boas-praticas?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Django REST Framework: construindo APIs RESTful do Zero",
+    "titulo_certificado_en": "Django REST Framework: building RESTful APIs from the beginning",
+    "data_certificado": "25-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/django-rest-framework-construindo-apis-restful-zero?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/django-rest-framework-construindo-apis-restful-zero?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Docker: criando e gerenciando containers",
+    "titulo_certificado_en": "Docker: creating and managing containers",
+    "data_certificado": "23-08-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/docker-criando-gerenciando-containers?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/docker-criando-gerenciando-containers?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Git e GitHub: compartilhando e colaborando em projetos",
+    "titulo_certificado_en": "Git and GitHub: sharing and collaborating on projects",
+    "data_certificado": "04-12-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/git-github-compartilhando-colaborando-projetos?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/git-github-compartilhando-colaborando-projetos?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Git e GitHub: dominando controle de versão de código",
+    "titulo_certificado_en": "Git and GitHub: mastering code version control",
+    "data_certificado": "24-06-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/git-github-dominando-controle-versao-codigo?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/git-github-dominando-controle-versao-codigo?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "HTML e CSS: responsividade com mobile-first",
+    "titulo_certificado_en": "HTML and CSS: mobile-first responsiveness",
+    "data_certificado": "12-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/html-css-responsividade-mobile-first?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/html-css-responsividade-mobile-first?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Inteligência emocional: aumente seu potencial de liderança",
+    "titulo_certificado_en": "Emotional intelligence: increase your leadership potential",
+    "data_certificado": "30-08-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/inteligencia-emocional-aumentando-potencial-lideranca?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/inteligencia-emocional-aumentando-potencial-lideranca?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Inteligência emocional: práticas para o cotidiano",
+    "titulo_certificado_en": "Emotional intelligence: practices for everyday life",
+    "data_certificado": "23-08-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/inteligencia-emocional?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/inteligencia-emocional?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "JavaScript: conhecendo o Browser e padrões de projeto",
+    "titulo_certificado_en": "JavaScript: Knowing the Browser and Design Patterns",
+    "data_certificado": "20-09-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/javascript-es6-orientacao-a-objetos-parte-1?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/javascript-es6-orientacao-a-objetos-parte-1?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Vericode",
+    "escola_imagem": "img/vericode.png",
+    "titulo_certificado_pt_br": "Fundamentos de Atlassian Jira para Membros de Projetos",
+    "titulo_certificado_en": "Atlassian Jira Fundamentals for Project Team Members",
+    "data_certificado": "17-09-2024",
+    "link_certificado_pt_br": "img/certifiers/fundamentos-de-atlassian-jira-para-membros-de-projetos.pdf",
+    "link_certificado_en": "img/certifiers/fundamentos-de-atlassian-jira-para-membros-de-projetos.pdf",
+    "imagem_certificado": "img/vericode.png"
+  },
+  {
+    "escola_titulo": "Vericode",
+    "escola_imagem": "img/vericode.png",
+    "titulo_certificado_pt_br": "Jira para Desenvolvedores de Software",
+    "titulo_certificado_en": "Jira for Software Developers",
+    "data_certificado": "24-09-2024",
+    "link_certificado_pt_br": "img/certifiers/jira-para-desenvolvedores-de-software.pdf",
+    "link_certificado_en": "img/certifiers/jira-para-desenvolvedores-de-software.pdf",
+    "imagem_certificado": "img/vericode.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Kanban: análises para implementação",
+    "titulo_certificado_en": "Kanban: analytics for implementation",
+    "data_certificado": "14-05-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/kanban-analises-implementacao?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/kanban-analises-implementacao?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Kanban: marque o ritmo com cadências",
+    "titulo_certificado_en": "Kanban: set the pace with cadences",
+    "data_certificado": "07-06-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/kanban-marque-ritmo-cadencias?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/kanban-marque-ritmo-cadencias?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Kubernetes: Pods, Services e ConfigMaps",
+    "titulo_certificado_en": "Kubernetes: Pods, Services and ConfigMaps",
+    "data_certificado": "07-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/kubernetes-pods-services-configmap?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/kubernetes-pods-services-configmap?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Liderança transformacional: criando uma cultura de excelência",
+    "titulo_certificado_en": "Transformational Leadership: Creating a Culture of Excellence",
+    "data_certificado": "12-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/lideranca-transformacional-criando-cultura-excelencia?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/lideranca-transformacional-criando-cultura-excelencia?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Pixel Art: criando um avatar",
+    "titulo_certificado_en": "Pixel Art: Creating an Avatar",
+    "data_certificado": "24-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/pixel-art-games?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/pixel-art-games?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Pontos fortes parte 1: descubra os seus e aprenda a gerenciá-los",
+    "titulo_certificado_en": "Strengths part 1: discover yours and learn to manage them",
+    "data_certificado": "05-12-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/pontos-fortes?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/pontos-fortes?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Pontos fortes parte 2: habilidades e competências",
+    "titulo_certificado_en": "Strengths part 2: skills and competencies",
+    "data_certificado": "12-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/pontos-fortes-habilidades-competencias?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/pontos-fortes-habilidades-competencias?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Python: aplicando a Orientação a Objetos",
+    "titulo_certificado_en": "Python: applying Object Orientation",
+    "data_certificado": "15-05-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/python-aplicando-orientacao-objetos?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/python-aplicando-orientacao-objetos?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Python: avance na Orientação a Objetos e consuma API",
+    "titulo_certificado_en": "Python: advancing Object Orientation and consuming API",
+    "data_certificado": "26-07-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/python-avance-orientacao-objetos-consuma-api?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/python-avance-orientacao-objetos-consuma-api?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Python: crie a sua primeira aplicação",
+    "titulo_certificado_en": "Python: creating your first application",
+    "data_certificado": "17-05-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/python-crie-sua-primeira-aplicacao?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/python-crie-sua-primeira-aplicacao?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Coursera",
+    "escola_imagem": "img/coursera.png",
+    "titulo_certificado_pt_br": "Python Basics",
+    "titulo_certificado_en": "Python Basics",
+    "data_certificado": "21-05-2024",
+    "link_certificado_pt_br": "https://www.coursera.org/account/accomplishments/verify/GMDLMR4QY5C8",
+    "link_certificado_en": "https://www.coursera.org/account/accomplishments/verify/GMDLMR4QY5C8",
+    "imagem_certificado": "img/coursera.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Python e APIs: conhecendo a biblioteca Requests",
+    "titulo_certificado_en": "Python and APIs: getting to know the Requests library",
+    "data_certificado": "30-10-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/python-apis-conhecendo-biblioteca-requests?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/python-apis-conhecendo-biblioteca-requests?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Síndrome do Impostor: reconheça seu sucesso e resultados",
+    "titulo_certificado_en": "Imposter Syndrome: recognize your success and results",
+    "data_certificado": "23-08-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/sindrome-do-impostor?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/sindrome-do-impostor?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "SQLite Online: executando consultas SQL",
+    "titulo_certificado_en": "SQLite Online: running SQL queries",
+    "data_certificado": "28-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/sqlite-online-executando-consultas-sql?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/sqlite-online-executando-consultas-sql?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "SQLite online: conhecendo instruções SQL",
+    "titulo_certificado_en": "SQLite online: getting to know SQL statements",
+    "data_certificado": "26-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/sqlite-online-conhecendo-instrucoes-sql?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/sqlite-online-conhecendo-instrucoes-sql?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Substance Painter: texturizando um modelo 3D",
+    "titulo_certificado_en": "Substance painter: texturizing a 3D model",
+    "data_certificado": "10-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/substance-painter-texturizando-modelo-3d?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/substance-painter-texturizando-modelo-3d?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Terminal: aprenda comandos para executar tarefas",
+    "titulo_certificado_en": "Terminal: learn commands to perform tasks",
+    "data_certificado": "28-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/terminal-comandos-executar-tarefas?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/terminal-comandos-executar-tarefas?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Transformação organizacional: Lean-Ágil além da TI",
+    "titulo_certificado_en": "Organizational Transformation: Lean-Agile Beyond IT",
+    "data_certificado": "05-08-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/transformacao-organizacional-lean-agil?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/transformacao-organizacional-lean-agil?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "TypeScript parte 1: evoluindo seu JavaScript",
+    "titulo_certificado_en": "TypeScript part 1: evolving your JavaScript",
+    "data_certificado": "04-10-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/typescript-parte1?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/typescript-parte1?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "TypeScript parte 2: avançando na linguagem",
+    "titulo_certificado_en": "TypeScript part 2: Advancing the Language",
+    "data_certificado": "25-10-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/typescript-avancando-linguagem?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/typescript-avancando-linguagem?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Typescript parte 3: mais técnicas e boas práticas",
+    "titulo_certificado_en": "Typescript part 3: more techniques and best practices",
+    "data_certificado": "08-11-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/typescript-tecnicas-boas-praticas?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/typescript-tecnicas-boas-praticas?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Unity 2D parte 1: criando um jogo 2D",
+    "titulo_certificado_en": "Unity 2D part 1: Creating a 2D game",
+    "data_certificado": "25-02-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/flappybirdunity1?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/flappybirdunity1?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "UX Design: entenda a área da User Experience",
+    "titulo_certificado_en": "UX Design: understand the User Experience area",
+    "data_certificado": "11-12-2024",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/ux-design-entenda-area-user-experience?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/ux-design-entenda-area-user-experience?lang=en",
+    "imagem_certificado": "img/alura.png"
+  },
+  {
+    "escola_titulo": "Alura",
+    "escola_imagem": "img/alura.png",
+    "titulo_certificado_pt_br": "Windows Prompt: utilizando o CMD",
+    "titulo_certificado_en": "Windows Prompt: using CMD",
+    "data_certificado": "12-11-2025",
+    "link_certificado_pt_br": "https://cursos.alura.com.br/certificate/robsonls0/windows-prompt-utilizando-cmd?lang=pt_br",
+    "link_certificado_en": "https://cursos.alura.com.br/certificate/robsonls0/windows-prompt-utilizando-cmd?lang=en",
+    "imagem_certificado": "img/alura.png"
+  }
+]
